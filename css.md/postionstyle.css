@@ -1,0 +1,27 @@
+*{
+  margin:0;
+  padding: 0;
+  box-sizing:border-box;
+}
+
+html,body{
+  height:100%;
+  width:100%;
+}
+
+.heading{
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serifi;
+  font-size:50px;
+  text-align: center;
+  margin : 20px;
+}
+
+.container{
+  height:50%;
+  width:50%;
+  background-color: aquamarine;
+}
+
+.diff{
+  background-color: red;
+}

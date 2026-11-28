@@ -1,0 +1,44 @@
+*{
+  margin:0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,body{
+  height :100%;
+  width: 100%;
+}
+
+.parent{
+  position:relative;
+  height: 50%;
+  width:50%;
+  background-color: red;
+}
+
+.child{
+  position:absolute;
+  height: 60%;
+  width:60%;
+  top:50%;
+  left:50%;
+  transform: translate(-50%,-50%);
+  background-color: yellow;
+  animation-name: movebox;
+  animation-duration: 8s;
+}
+
+@keyframes movebox{
+  0%{
+    transform: translate(0px);
+  }
+  50%{
+    transform: translate(500px);
+  }
+  60%{
+    transform:rotate(180deg);
+  }
+  100%{
+    transform:translate(900px);
+  }
+}

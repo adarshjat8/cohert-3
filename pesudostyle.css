@@ -1,0 +1,59 @@
+*{
+  margin:0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,body{
+  height :100%;
+  width: 100%;
+}
+
+.container{
+  height:60%;
+  width: 50%;
+  background-color: rgb(103, 17, 17);
+}
+
+.box{
+  height:20%;
+  background-color: rgb(173, 144, 144);
+  margin-bottom: 10px;
+}
+
+.box:first-child{
+  background-color: teal;
+}
+
+.box:nth-child(2){
+  background-color: black;
+}
+
+.box:nth-child(3){
+  transition:all .5s ease-in-out;
+  background-color: blueviolet;
+  transform:rotate(180deg);
+}
+
+.box:nth-child(4){
+  background-color: aqua;
+  transform:translate(100px,0);
+}
+
+button{
+  width: 30%;
+  transition: all ease-in-out 1s;
+}
+button:hover{
+  background-color: red;
+  color:white;
+}
+input{
+  outline:none;
+}
+input:focus{
+  border:4px solid rgb(55, 26, 26);
+}
+#box-3:hover{
+  transform: scale(1.4);
+} 

@@ -1,0 +1,32 @@
+*{
+  margin:0;
+  padding: 0;
+  box-sizing:border-box;
+}
+
+html,body{
+  height:100%;
+  width:100%;
+}
+
+.heading{
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serifi;
+  font-size:50px;
+  text-align: center;
+  margin : 20px;
+}
+
+.container{
+  height:90%;
+  display: grid;
+  gap : 10px;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  background-color: rgb(26, 140, 140);
+}
+
+.box{
+  display:flex;
+  justify-content: center;
+  align-items:center;
+  background-color: rgb(190, 100, 17);
+}

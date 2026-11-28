@@ -1,0 +1,44 @@
+*{
+  margin:0;
+  padding: 0;
+  box-sizing:border-box;
+}
+
+html,body{
+  height:200%;
+  width:100%;
+  display:flex;
+  flex-direction: column;
+  gap:10px;
+
+}
+
+.heading{
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serifi;
+  font-size:50px;
+  text-align: center;
+  margin : 20px;
+}
+
+.container{
+ 
+  position: relative;
+  height:50%;
+  width:50%;
+  background-color: aquamarine;
+}
+
+.diff{
+  position:absolute;
+  height:50%;
+  width:50%;
+  background-color: red;
+}
+.diff2{
+  position:absolute;
+  height: 50%;
+  width:50%;
+  left:50%;
+  top:25%;
+  background-color: green;
+}
